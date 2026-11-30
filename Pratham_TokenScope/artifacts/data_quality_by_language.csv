@@ -1,0 +1,9 @@
+language,script,measurement_rows,aligned_sentences,average_characters,average_tokens,text_outliers,token_outliers
+Arabic,Arabic,480,240,111.07916666666667,57.49791666666667,6,10
+Chinese,Han,480,240,45.9875,43.3875,9,15
+English,Latin,480,240,125.5,26.3875,4,5
+Hindi,Devanagari,480,240,125.12916666666666,81.98125,5,10
+Kannada,Kannada,480,240,129.70416666666668,138.55833333333334,4,9
+Russian,Cyrillic,480,240,139.59166666666667,52.025,4,6
+Spanish,Latin,480,240,151.30416666666667,37.7125,5,9
+Tamil,Tamil,480,240,144.87083333333334,121.725,5,10

@@ -1,0 +1,18 @@
+
+[theme]
+base = "dark"
+
+# Primary accent color
+primaryColor = "#4F8CFF"
+
+# Main application background
+backgroundColor = "#101B33"
+
+# Sidebar, cards and secondary sections
+secondaryBackgroundColor = "#192944"
+
+# Main text color
+textColor = "#F1F5F9"
+
+# Font
+font = "sans serif"

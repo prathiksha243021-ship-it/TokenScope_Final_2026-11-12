@@ -1,0 +1,19 @@
+{
+  "raw_rows": 3840,
+  "cleaned_rows": 3840,
+  "missing_rows_removed": 0,
+  "blank_rows_removed": 0,
+  "invalid_token_counts_removed": 0,
+  "exact_duplicates_removed": 0,
+  "duplicate_measurement_keys_removed": 0,
+  "leading_trailing_whitespace_fixed": 0,
+  "repeated_whitespace_fixed": 0,
+  "unicode_nfc_normalized": 0,
+  "control_character_rows_fixed": 206,
+  "text_length_outliers_flagged": 42,
+  "token_count_outliers_flagged": 74,
+  "complete_aligned_cases": 240,
+  "incomplete_cases": 0,
+  "languages": 8,
+  "tokenizers": 2
+}
